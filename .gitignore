@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+pwm_ir_send
+ac_packs/
+data/
+learned/
+.DS_Store

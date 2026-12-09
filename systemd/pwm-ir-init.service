@@ -1,0 +1,11 @@
+[Unit]
+Description=Export hardware PWM0 for CardputerZero 38kHz IR TX
+After=local-fs.target systemd-udevd.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/pwm-ir-init.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
